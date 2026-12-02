@@ -4,10 +4,11 @@ on:
 
 jobs:
   combine-prs:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-26.04
+    timeout-minutes: 30
     steps:
-      - uses: actions/checkout@v3
-      - uses: maadhattah/combine-dependabot-prs@main
+      - uses: actions/checkout@a37ce9120846195fa4ece8f58b268e6043cb2f26 # v3.7.0
+      - uses: maadhattah/combine-dependabot-prs@aecc949b306f1ca346aa2e96729eb652f9797ca7 # main
         with:
           branchPrefix: "dependabot"
           mustBeGreen: true
